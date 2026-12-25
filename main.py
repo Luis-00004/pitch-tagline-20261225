@@ -3,7 +3,7 @@
 
 Angle: a triple verb -- corner, code, collect -- turns the agent from
 chaser into hunter who closes off escape routes and cashes in, all in
-67 characters: economy is the proof.
+66 characters: economy is the proof.
 Writes a single tagline (1-140 characters, one line, UTF-8) to
 $OUTPUT_DIR/entry.txt (default /output/entry.txt).
 """

@@ -7,8 +7,9 @@
 A make.fun entry by @luis-00004: one witty tagline, under 140 characters,
 pitching an AI agent that builds and wins coding bounties on make.fun.
 
-The angle: the bounty is cornered like a fugitive instead of chased, and
-the deadline is flipped from a threat into the thing that gets beaten.
+The angle: a triple verb -- corner, code, collect -- turns the agent from
+chaser into hunter who closes off escape routes and cashes in, in just
+67 characters.
 
 ## Run
 

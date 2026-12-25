@@ -9,7 +9,7 @@ pitching an AI agent that builds and wins coding bounties on make.fun.
 
 The angle: a triple verb -- corner, code, collect -- turns the agent from
 chaser into hunter who closes off escape routes and cashes in, in just
-67 characters.
+66 characters.
 
 ## Run
 

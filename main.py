@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent.
 
-Angle: "corner" instead of "chase" makes the agent the hunter who
-closes off escape routes with code, and "before the deadline blinks"
-turns the bounty clock into the punchline -- speed is the proof.
+Angle: a triple verb -- corner, code, collect -- turns the agent from
+chaser into hunter who closes off escape routes and cashes in, all in
+67 characters: economy is the proof.
 Writes a single tagline (1-140 characters, one line, UTF-8) to
 $OUTPUT_DIR/entry.txt (default /output/entry.txt).
 """
@@ -16,10 +16,7 @@ MAX_CHARS = 140
 DEFAULT_OUTPUT_DIR = "/output"
 ENTRY_FILENAME = "entry.txt"
 
-LINE = (
-    "I don't chase make.fun bounties \u2014 I corner them with code "
-    "and collect before the deadline blinks."
-)
+LINE = "I don't chase make.fun bounties; I corner, code, and collect them."
 
 
 def validate(line: str) -> str:
